@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ted Studio | About</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+    <div class="bg-glow bg-glow-a"></div>
+    <div class="bg-glow bg-glow-c"></div>
+
+    <header class="site-header container">
+        <a class="brand" href="index.html">Ted Studio</a>
+        <nav class="nav">
+            <a href="index.html" data-link="index">Home</a>
+            <a href="about.html" data-link="about">About</a>
+            <a href="contact.html" data-link="contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container page-enter">
+        <section class="card hero-small">
+            <p class="eyebrow">About This Site</p>
+            <h1>I am Ted, a developer who keeps improving</h1>
+            <p class="lead">
+                This page shows my current learning direction and demonstrates how
+                a front-end page can evolve from simple display to interactive content.
+            </p>
+        </section>
+
+        <section class="grid-3 stagger">
+            <article class="card">
+                <h2>Learning Stage</h2>
+                <p>Strengthening HTML, CSS, and JavaScript basics through real mini projects.</p>
+            </article>
+            <article class="card">
+                <h2>Next Goal</h2>
+                <p>Build Node.js APIs and make message data truly persistent.</p>
+            </article>
+            <article class="card">
+                <h2>Long-Term Direction</h2>
+                <p>Build a full-stack personal site with login, blog, portfolio, and search.</p>
+            </article>
+        </section>
+
+        <section class="card">
+            <div class="media-header">
+                <h2>Project Search</h2>
+                <span id="searchCount" class="meta-pill">4 items total</span>
+            </div>
+            <input id="projectSearch" class="text-input" type="text" placeholder="Type keywords, e.g. JavaScript / CSS / API">
+            <div id="projectGrid" class="grid-2 project-grid">
+                <article class="card project-item" data-title="personal homepage" data-tags="html css responsive navigation">
+                    <h3>Personal Homepage</h3>
+                    <p>Multi-page structure, responsive layout, and consistent navigation style.</p>
+                </article>
+                <article class="card project-item" data-title="random image widget" data-tags="javascript fetch api interaction">
+                    <h3>Random Image Widget</h3>
+                    <p>Refresh images by button click to make the page more dynamic.</p>
+                </article>
+                <article class="card project-item" data-title="local message board" data-tags="localstorage javascript data persistence">
+                    <h3>Local Message Board</h3>
+                    <p>Uses browser local storage so content stays after refresh.</p>
+                </article>
+                <article class="card project-item" data-title="animated cards" data-tags="hover css animation">
+                    <h3>Animated Cards</h3>
+                    <p>Hover scale and shadow transitions for better visual feedback.</p>
+                </article>
+            </div>
+            <p id="emptyHint" class="meta-text is-hidden">No matching content found. Try another keyword.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer container">
+        <p>Thanks for visiting. Every small page is a step toward a complete project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
